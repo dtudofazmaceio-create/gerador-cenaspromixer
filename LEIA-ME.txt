@@ -3,10 +3,11 @@
 O celular só instala um programa pelo ícone quando ele está em um endereço
 da internet com https. Faça isto uma vez, no computador:
 
-1. Extraia este ZIP. A pasta certa é a que mostra o arquivo index.html.
-2. Abra app.netlify.com/drop e crie uma conta gratuita.
-3. Arraste essa pasta para a página.
-4. Guarde o endereço que aparecer, terminado em netlify.app.
+1. Extraia este ZIP em uma pasta.
+2. No GitHub, abra o seu repositório e toque em Add file, Upload files.
+3. Selecione TODOS os arquivos da pasta e arraste para a página.
+   Não há pasta dentro de pasta: são só arquivos soltos.
+4. Toque em Commit changes e espere cerca de 2 minutos.
    Quem tiver o endereço consegue abrir o programa.
    As suas bandas e cenas não vão junto: ficam só no aparelho.
 
@@ -27,5 +28,4 @@ O programa instalado começa vazio. No sistema antigo, abra Cenas e use a
 cópia de segurança. Depois restaure essa cópia no programa instalado.
 
 VERSÃO NOVA
-Arraste a pasta nova para a área de Deploys do mesmo site na Netlify.
-O endereço e o ícone continuam os mesmos.
+Envie os arquivos novos do mesmo jeito. Eles trocam os antigos.

@@ -1,0 +1,31 @@
+﻿PALCOPRONTO: COMO INSTALAR COM O ÍCONE PRÓPRIO
+
+O celular só instala um programa pelo ícone quando ele está em um endereço
+da internet com https. Faça isto uma vez, no computador:
+
+1. Extraia este ZIP. Fica a pasta PalcoPronto_App.
+2. Abra app.netlify.com/drop e crie uma conta gratuita.
+3. Arraste a pasta PalcoPronto_App para a página.
+4. Guarde o endereço que aparecer, terminado em netlify.app.
+   Quem tiver o endereço consegue abrir o programa.
+   As suas bandas e cenas não vão junto: ficam só no aparelho.
+
+ANDROID
+Abra o endereço no Chrome, toque nos três pontos e escolha
+Adicionar à tela inicial, Instalar.
+
+IPHONE E IPAD
+Abra o endereço no Safari, toque em Compartilhar e escolha
+Adicionar à Tela de Início.
+
+COMPUTADOR
+Abra o endereço no Chrome ou no Edge e clique no ícone de instalar,
+no fim da barra de endereço.
+
+SUAS BANDAS E CENAS
+O programa instalado começa vazio. No sistema antigo, abra Cenas e use a
+cópia de segurança. Depois restaure essa cópia no programa instalado.
+
+VERSÃO NOVA
+Arraste a pasta nova para a área de Deploys do mesmo site na Netlify.
+O endereço e o ícone continuam os mesmos.

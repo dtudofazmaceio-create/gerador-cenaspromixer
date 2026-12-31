@@ -1,0 +1,60 @@
+{
+ "id": "./",
+ "name": "PalcoPronto",
+ "short_name": "PalcoPronto",
+ "description": "Cenas prontas para a mesa Ui24R: banda, local, voz, retornos e palco em 3D.",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b1020",
+ "theme_color": "#090b14",
+ "categories": [
+  "music",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icones/icone-mascara-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icones/icone-mascara-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icones/tela-computador.png",
+   "sizes": "1366x820",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Montagem da banda no computador"
+  },
+  {
+   "src": "icones/tela-celular.png",
+   "sizes": "390x844",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Montagem da banda no celular"
+  }
+ ]
+}

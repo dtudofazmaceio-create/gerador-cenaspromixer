@@ -24,8 +24,8 @@ Abra o endereço no Chrome ou no Edge e clique no ícone de instalar,
 no fim da barra de endereço.
 
 RIDERS POR LINK
-O arquivo rider.html é a página que a banda abre. Ele precisa estar no
-repositório junto com os outros. A conexão com o GitHub é feita dentro do
+O arquivo rider.html é a página que a banda abre, e o palco3d.js desenha os
+músicos no palco. Os dois precisam estar no repositório junto com os outros. A conexão com o GitHub é feita dentro do
 programa, em Riders por link. Nunca coloque a chave em um arquivo daqui.
 
 SUAS BANDAS E CENAS

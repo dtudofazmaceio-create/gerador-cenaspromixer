@@ -1,5 +1,5 @@
 // guarda o programa no aparelho para abrir sem internet; com internet, busca a versao nova
-const C='palcopronto-45f6bca4b6',A=['./','manifest.webmanifest','favicon.ico','icone-192.png','icone-512.png','icone-256.png','palcopronto-ipad-180.png'];
+const C='palcopronto-d93ed9327e',A=['./','manifest.webmanifest','favicon.ico','icone-192.png','icone-512.png','icone-256.png','palcopronto-ipad-180.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>Promise.all(A.map(a=>c.add(a).catch(()=>{})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('palcopronto-')&&k!==C&&k!=='palcopronto-fontes'&&k!=='palcopronto-leitor').map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET')return;const u=new URL(q.url);
